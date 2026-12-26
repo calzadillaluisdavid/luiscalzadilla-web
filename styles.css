@@ -514,7 +514,7 @@ p {
   }
   .nav-links {
     gap: 14px;
-    font-size: 0.84rem;
+    font-size: 0.7rem;
   }
   .bento-grid {
     grid-template-columns: 1fr;
